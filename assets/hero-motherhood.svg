@@ -1,0 +1,46 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background decorative elements -->
+  <circle cx="200" cy="200" r="180" fill="#ecfeff"/>
+  <circle cx="100" cy="100" r="40" fill="#cffafe" opacity="0.5"/>
+  <circle cx="320" cy="120" r="30" fill="#cffafe" opacity="0.5"/>
+  <circle cx="80" cy="300" r="35" fill="#cffafe" opacity="0.3"/>
+  <circle cx="340" cy="280" r="45" fill="#cffafe" opacity="0.4"/>
+
+  <!-- Mother figure base -->
+  <ellipse cx="160" cy="175" rx="55" ry="65" fill="#0891b2" opacity="0.15"/>
+
+  <!-- Mother's body -->
+  <!-- Head -->
+  <circle cx="165" cy="145" r="35" fill="#0891b2"/>
+  <!-- Hair suggestion -->
+  <ellipse cx="165" cy="125" rx="30" ry="20" fill="#0e7490"/>
+  <!-- Body/torso -->
+  <path d="M130 175C130 175 142 225 165 250C188 225 200 175 200 175H130Z" fill="#0891b2"/>
+  <!-- Arms embracing -->
+  <path d="M130 185C120 195 140 210 165 200" stroke="#0891b2" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M200 185C210 195 190 210 165 200" stroke="#0891b2" stroke-width="8" stroke-linecap="round" fill="none"/>
+
+  <!-- Baby/bump -->
+  <ellipse cx="205" cy="195" rx="35" ry="30" fill="#0e7490"/>
+  <!-- Baby head suggestion -->
+  <circle cx="205" cy="185" r="18" fill="#0e7490"/>
+
+  <!-- Heart connection line -->
+  <path d="M180 175Q195 175 195 185" stroke="#f472b6" stroke-width="2.5" fill="none" stroke-dasharray="4 2"/>
+  <!-- Heart icons -->
+  <circle cx="180" cy="175" r="5" fill="#f472b6"/>
+  <circle cx="195" cy="185" r="4" fill="#f472b6"/>
+
+  <!-- Decorative sparkles -->
+  <g fill="#06b6d4">
+    <circle cx="90" cy="140" r="6" opacity="0.4"/>
+    <circle cx="260" cy="110" r="5" opacity="0.5"/>
+    <circle cx="310" cy="200" r="8" opacity="0.3"/>
+    <circle cx="100" cy="250" r="5" opacity="0.4"/>
+    <circle cx="350" cy="160" r="6" opacity="0.3"/>
+    <circle cx="70" cy="200" r="4" opacity="0.5"/>
+  </g>
+
+  <!-- Gentle circular accent -->
+  <circle cx="200" cy="200" r="140" stroke="#06b6d4" stroke-width="1.5" fill="none" opacity="0.2" stroke-dasharray="8 8"/>
+</svg>
