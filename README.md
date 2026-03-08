@@ -1,22 +1,28 @@
-# MotherWell Landing Page
+# Serenity Flow | Yoga & Pilates Studio Landing Page
 
-A professional, clinical landing page for MotherWell - a motherhood appointment booking service.
+A serene, wellness-focused landing page for Serenity Flow - a Yoga and Pilates studio offering classes for all experience levels.
 
 ## Features
 
 - **Responsive Design**: Mobile-first approach with breakpoints for tablets and desktops
-- **Professional Aesthetic**: Clean, medical-inspired blue/teal color palette
+- **Calming Wellness Aesthetic**: Purple, teal, and green color palette promoting relaxation
 - **Complete Sections**:
-  - Hero with trust indicators
-  - Services (6 maternity care categories)
-  - How It Works (3-step process)
-  - Pricing (3 tiers)
-  - Testimonials (3 reviews)
+  - Hero with trust indicators (students, classes, experience)
+  - Classes (6 yoga and pilates offerings)
+  - Weekly schedule with interactive tabs
+  - Instructor profile with certifications
+  - Membership pricing (3 tiers)
+  - Testimonials (3 student reviews)
   - FAQ (6 expandable items)
-  - Contact form
-  - Footer with links
+  - Join/contact form with multiple fields
+  - Footer with links and contact information
 - **Accessibility**: Semantic HTML, ARIA labels, keyboard navigation support
-- **Interactive Elements**: Mobile menu toggle, smooth scrolling, form handling
+- **Interactive Elements**: 
+  - Mobile navigation toggle
+  - Schedule day/weekend tabs
+  - Smooth scrolling
+  - Form validation
+  - Hover effects on cards and buttons
 
 ## Viewing Locally
 
@@ -63,7 +69,7 @@ prodTest/
 ├── index.html              # Main landing page
 ├── styles.css              # All styling (mobile-first)
 ├── assets/
-│   ├── hero-motherhood.svg # Hero illustration
+│   ├── hero-motherhood.svg # Original hero illustration
 │   └── favicon.svg         # Site favicon
 └── README.md              # This file
 ```
@@ -71,10 +77,11 @@ prodTest/
 ## Design Decisions
 
 ### Color Palette
-- Primary: `#0891b2` (cyan-500) - Medical, calming
-- Secondary: `#0e7490` (cyan-700) - Depth
-- Accent: `#f472b6` (pink-400) - Warmth, motherhood
-- Backgrounds: White, light grays, and subtle tints
+- Primary: `#7c3aed` (violet-600) - Spiritual, calming
+- Secondary: `#059669` (emerald-600) - Growth, balance
+- Accent: `#db2777` (pink-600) - Passion, energy
+- Warm: `#f59e0b` (amber-500) - Warmth, vitality
+- Backgrounds: White, soft purples, and light greens
 
 ### Typography
 - System font stack for optimal performance
@@ -94,11 +101,73 @@ prodTest/
 - Color contrast meets WCAG AA standards
 - Keyboard navigation support
 
+## Sections Overview
+
+### Hero
+- Welcoming headline and call-to-action
+- Trust indicators showing community size
+- Custom lotus flower illustration
+- Primary and secondary CTA buttons
+
+### Classes
+- 6 class types: Hatha Yoga, Vinyasa Flow, Mat Pilates, Yin Yoga, Power Yoga, Prenatal Yoga
+- Each card shows level and duration
+- Hover effects for engagement
+- Custom SVG icons for each class
+
+### Schedule
+- Interactive weekday/weekend tabs
+- Shows time, class name, description, and instructor
+- Book buttons for each class
+- Responsive grid layout
+
+### Instructor
+- Lead instructor profile (Maya Chen)
+- Certifications displayed as badges
+- Professional bio and experience
+- Custom yoga pose illustration
+
+### Pricing
+- Three tiers: Drop-In ($20), Monthly Unlimited ($149), 10-Class Pack ($150)
+- Feature comparison
+- Highlighted "Best Value" option
+- Clear pricing structure
+
+### Testimonials
+- 3 authentic student reviews
+- Star ratings
+- Avatar initials
+- Member duration context
+
+### FAQ
+- 6 common questions with expandable answers
+- Smooth details/summary animation
+- Covers experience, equipment, booking, cancellations, ages, and private sessions
+
+### Join/Contact
+- Comprehensive lead capture form
+- Multiple contact methods
+- Feature highlights
+- Privacy-focused design
+
 ## Customization
 
 To customize the landing page:
 
 1. **Colors**: Edit CSS variables in `:root` section of `styles.css`
 2. **Content**: Modify text in `index.html`
-3. **Images**: Replace SVG files in `assets/` folder
-4. **Services/Pricing**: Edit corresponding sections in HTML
+3. **Images**: Replace SVG illustrations in `assets/` folder
+4. **Classes/Schedule**: Edit corresponding sections in HTML
+5. **Pricing**: Update pricing tiers and features in the pricing section
+6. **Instructor**: Update instructor info, photo, and bio
+
+## Dummy Data
+
+This landing page uses placeholder data including:
+- Fake instructor name (Maya Chen)
+- Sample pricing plans
+- Placeholder testimonials
+- Generic contact information
+- Dummy schedule times
+
+Replace all dummy data with real information before going live.
