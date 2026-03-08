@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotherWell | Expert Maternity Care Appointments</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" aria-label="MotherWell Home">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <circle cx="20" cy="20" r="15" stroke="#0891b2" stroke-width="2.5"/>
+                    <path d="M20 12C20 12 23 15 23 18C23 20.5 21.5 22 20 22C18.5 22 17 20.5 17 18C17 15 20 12 20 12Z" fill="#0891b2"/>
+                    <path d="M14 26C14 24.5 16 23 20 23C24 23 26 24.5 26 26" stroke="#0891b2" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+                <span>MotherWell</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 id="hero-heading" class="hero-title">Expert Maternity Care, When You Need It</h1>
+                <p class="hero-subtitle">Book appointments with certified obstetricians and midwives. From prenatal checkups to postpartum support, we're here for every step of your journey.</p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">Book Your Appointment</a>
+                    <a href="#services" class="btn btn-outline">Explore Services</a>
+                </div>
+                <div class="hero-trust">
+                    <div class="trust-item">
+                        <span class="trust-number">500+</span>
+                        <span class="trust-label">Providers</span>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-number">50K+</span>
+                        <span class="trust-label">Appointments</span>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-number">4.9★</span>
+                        <span class="trust-label">Rating</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <svg class="hero-illustration" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <!-- Background circle -->
+                    <circle cx="200" cy="200" r="180" fill="#ecfeff"/>
+                    <!-- Mother figure -->
+                    <ellipse cx="170" cy="160" rx="45" ry="55" fill="#0891b2" opacity="0.2"/>
+                    <circle cx="170" cy="160" r="30" fill="#0891b2"/>
+                    <path d="M140 190C140 190 150 230 170 250C190 230 200 190 200 190H140Z" fill="#0891b2"/>
+                    <!-- Baby position -->
+                    <ellipse cx="210" cy="175" rx="28" ry="25" fill="#0e7490"/>
+                    <circle cx="210" cy="170" r="12" fill="#0e7490"/>
+                    <!-- Heart connection -->
+                    <path d="M185 175Q197 175 198 175" stroke="#f472b6" stroke-width="2" fill="none"/>
+                    <circle cx="185" cy="175" r="4" fill="#f472b6"/>
+                    <!-- Decorative elements -->
+                    <circle cx="130" cy="130" r="8" fill="#06b6d4" opacity="0.3"/>
+                    <circle cx="250" cy="140" r="6" fill="#06b6d4" opacity="0.3"/>
+                    <circle cx="280" cy="200" r="10" fill="#06b6d4" opacity="0.2"/>
+                    <circle cx="120" cy="220" r="7" fill="#06b6d4" opacity="0.2"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services" aria-labelledby="services-heading">
+        <div class="container">
+            <header class="section-header">
+                <h2 id="services-heading" class="section-title">Our Services</h2>
+                <p class="section-subtitle">Comprehensive maternity care tailored to your needs</p>
+            </header>
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="20" stroke="#0891b2" stroke-width="2"/>
+                            <path d="M24 14V34M14 24H34" stroke="#0891b2" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Prenatal Care</h3>
+                    <p class="service-description">Regular checkups, ultrasound scans, and health monitoring throughout your pregnancy journey.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="20" stroke="#0891b2" stroke-width="2"/>
+                            <path d="M24 16C24 16 28 20 28 24C28 27 25.5 29 24 29C22.5 29 20 27 20 24C20 20 24 16 24 16Z" fill="#0891b2"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Labor & Delivery</h3>
+                    <p class="service-description">Expert obstetrician support during labor with 24/7 emergency availability.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="20" stroke="#0891b2" stroke-width="2"/>
+                            <path d="M18 30C18 30 20 24 24 24C28 24 30 30 30 30" stroke="#0891b2" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="24" cy="18" r="5" stroke="#0891b2" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Postpartum Care</h3>
+                    <p class="service-description">Physical recovery support, mental wellness checks, and newborn care guidance.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="20" stroke="#0891b2" stroke-width="2"/>
+                            <path d="M16 18L22 30L26 22L32 30L32 18" stroke="#0891b2" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Lactation Consulting</h3>
+                    <p class="service-description">Breastfeeding support from certified lactation consultants, including in-home visits.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="20" stroke="#0891b2" stroke-width="2"/>
+                            <path d="M24 14C24 14 20 18 20 22C20 25 21.5 27 24 27C26.5 27 28 25 28 22C28 18 24 14 24 14Z" fill="#0891b2"/>
+                            <path d="M18 32C18 30.5 21 28.5 24 28.5C27 28.5 30 30.5 30 32" stroke="#0891b2" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">High-Risk Pregnancy</h3>
+                    <p class="service-description">Specialized care for complex pregnancies with maternal-fetal medicine specialists.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="20" stroke="#0891b2" stroke-width="2"/>
+                            <rect x="16" y="16" width="16" height="16" rx="2" stroke="#0891b2" stroke-width="2"/>
+                            <path d="M20 24H28" stroke="#0891b2" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M24 20V28" stroke="#0891b2" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Virtual Consultations</h3>
+                    <p class="service-description">Secure video appointments with healthcare providers from the comfort of your home.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works" aria-labelledby="how-it-works-heading">
+        <div class="container">
+            <header class="section-header">
+                <h2 id="how-it-works-heading" class="section-title">How It Works</h2>
+                <p class="section-subtitle">Book your appointment in three simple steps</p>
+            </header>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number" aria-hidden="true">1</div>
+                    <h3 class="step-title">Search Providers</h3>
+                    <p class="step-description">Browse our network of certified obstetricians, midwives, and specialists in your area.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number" aria-hidden="true">2</div>
+                    <h3 class="step-title">Choose & Schedule</h3>
+                    <p class="step-description">Select a provider, view availability, and book a time that works for you.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number" aria-hidden="true">3</div>
+                    <h3 class="step-title">Get Care</h3>
+                    <p class="step-description">Attend your appointment in-person or virtually. Receive follow-up and reminders.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing" aria-labelledby="pricing-heading">
+        <div class="container">
+            <header class="section-header">
+                <h2 id="pricing-heading" class="section-title">Pricing Plans</h2>
+                <p class="section-subtitle">Flexible options to suit your healthcare needs</p>
+            </header>
+            <div class="pricing-grid">
+                <article class="pricing-card">
+                    <h3 class="pricing-tier">Pay-Per-Visit</h3>
+                    <div class="pricing-price">
+                        <span class="pricing-amount">$75</span>
+                        <span class="pricing-period">/visit</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Single consultation</li>
+                        <li>In-person or virtual visit</li>
+                        <li>Basic follow-up</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline pricing-cta">Get Started</a>
+                </article>
+                <article class="pricing-card pricing-featured">
+                    <div class="pricing-badge">Most Popular</div>
+                    <h3 class="pricing-tier">Pregnancy Package</h3>
+                    <div class="pricing-price">
+                        <span class="pricing-amount">$299</span>
+                        <span class="pricing-period">/trimester</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Up to 8 prenatal visits</li>
+                        <li>Ultrasound coordination</li>
+                        <li>Labor support line</li>
+                        <li>2 postpartum checkups</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary pricing-cta">Get Started</a>
+                </article>
+                <article class="pricing-card">
+                    <h3 class="pricing-tier">Complete Care</h3>
+                    <div class="pricing-price">
+                        <span class="pricing-amount">$899</span>
+                        <span class="pricing-period">/full term</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Unlimited prenatal visits</li>
+                        <li>Priority scheduling</li>
+                        <li>Lactation consulting</li>
+                        <li>6 weeks postpartum care</li>
+                        <li>Mental health support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline pricing-cta">Get Started</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials" aria-labelledby="testimonials-heading">
+        <div class="container">
+            <header class="section-header">
+                <h2 id="testimonials-heading" class="section-title">What Mothers Say</h2>
+                <p class="section-subtitle">Trusted by thousands of families</p>
+            </header>
+            <div class="testimonials-grid">
+                <article class="testimonial-card">
+                    <div class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</div>
+                    <blockquote class="testimonial-quote">
+                        "MotherWell made my pregnancy journey so much easier. Being able to book appointments online and have virtual check-ins was a lifesaver during busy weeks."
+                    </blockquote>
+                    <footer class="testimonial-author">
+                        <div class="author-avatar" aria-hidden="true">SE</div>
+                        <div>
+                            <cite class="author-name">Sarah E.</cite>
+                            <p class="author-details">First-time mother</p>
+                        </div>
+                    </footer>
+                </article>
+                <article class="testimonial-card">
+                    <div class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</div>
+                    <blockquote class="testimonial-quote">
+                        "The lactation consultant I found through MotherWell was incredible. She came to our home and helped us overcome breastfeeding challenges in just one session."
+                    </blockquote>
+                    <footer class="testimonial-author">
+                        <div class="author-avatar" aria-hidden="true">MJ</div>
+                        <div>
+                            <cite class="author-name">Maria J.</cite>
+                            <p class="author-details">Mother of two</p>
+                        </div>
+                    </footer>
+                </article>
+                <article class="testimonial-card">
+                    <div class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</div>
+                    <blockquote class="testimonial-quote">
+                        "As a high-risk pregnancy case, finding the right specialists was overwhelming. MotherWell connected me with an excellent maternal-fetal medicine team."
+                    </blockquote>
+                    <footer class="testimonial-author">
+                        <div class="author-avatar" aria-hidden="true">AL</div>
+                        <div>
+                            <cite class="author-name">Amanda L.</cite>
+                            <p class="author-details">High-risk pregnancy</p>
+                        </div>
+                    </footer>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq" aria-labelledby="faq-heading">
+        <div class="container">
+            <header class="section-header">
+                <h2 id="faq-heading" class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Find answers to common questions</p>
+            </header>
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary class="faq-question">How do I book an appointment?</summary>
+                    <div class="faq-answer">
+                        <p>Click on "Book Now" and fill out our simple form. You'll be able to search for providers, view their availability, and select a time slot that works for you. You'll receive a confirmation email with appointment details.</p>
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary class="faq-question">What insurance plans do you accept?</summary>
+                    <div class="faq-answer">
+                        <p>We work with most major insurance providers including Blue Cross Blue Shield, Aetna, Cigna, United Healthcare, and Medicare. During booking, you can verify your coverage and any out-of-pocket costs.</p>
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary class="faq-question">Are virtual consultations available?</summary>
+                    <div class="faq-answer">
+                        <p>Yes! Many of our providers offer secure video consultations for appropriate appointments. Virtual visits are available for checkups, follow-ups, lactation consulting, and mental health support.</p>
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary class="faq-question">Can I cancel or reschedule appointments?</summary>
+                    <div class="faq-answer">
+                        <p>Absolutely. You can cancel or reschedule up to 24 hours before your appointment at no charge. Simply log into your account, go to your appointments, and make the change. Emergency situations are handled case by case.</p>
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary class="faq-question">Are your providers licensed and certified?</summary>
+                    <div class="faq-answer">
+                        <p>Yes, all healthcare providers on our platform are fully licensed, board-certified, and undergo rigorous credentialing. This includes obstetricians, midwives, nurse practitioners, and lactation consultants.</p>
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary class="faq-question">What if I need emergency care?</summary>
+                    <div class="faq-answer">
+                        <p>MotherWell is for scheduled appointments, not emergencies. If you experience severe pain, bleeding, or any concerning symptoms, please call your healthcare provider's emergency line, go to the nearest emergency room, or dial 911.</p>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact/CTA Section -->
+    <section id="contact" class="contact" aria-labelledby="contact-heading">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2 id="contact-heading" class="contact-title">Ready to Book Your Care?</h2>
+                    <p class="contact-description">Take the first step toward a supported pregnancy journey. Our team is here to help you find the perfect provider for your needs.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                            <span>support@motherwell.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                            </svg>
+                            <span>1-800-MOTHERWELL</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Full Name</label>
+                        <input type="text" id="name" name="name" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" id="email" name="email" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone" class="form-label">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" class="form-input">
+                    </div>
+                    <div class="form-group">
+                        <label for="service" class="form-label">Service Interested In</label>
+                        <select id="service" name="service" class="form-input">
+                            <option value="">Select a service</option>
+                            <option value="prenatal">Prenatal Care</option>
+                            <option value="delivery">Labor & Delivery</option>
+                            <option value="postpartum">Postpartum Care</option>
+                            <option value="lactation">Lactation Consulting</option>
+                            <option value="high-risk">High-Risk Pregnancy</option>
+                            <option value="virtual">Virtual Consultation</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">Additional Notes</label>
+                        <textarea id="message" name="message" class="form-textarea" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Request Appointment</button>
+                    <p class="form-note">We'll contact you within 24 hours to confirm your appointment.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <circle cx="20" cy="20" r="15" stroke="#0891b2" stroke-width="2.5"/>
+                        <path d="M20 12C20 12 23 15 23 18C23 20.5 21.5 22 20 22C18.5 22 17 20.5 17 18C17 15 20 12 20 12Z" fill="#0891b2"/>
+                        <path d="M14 26C14 24.5 16 23 20 23C24 23 26 24.5 26 26" stroke="#0891b2" stroke-width="2.5" stroke-linecap="round"/>
+                    </svg>
+                    <span>MotherWell</span>
+                </div>
+                <p class="footer-tagline">Expert maternity care, when you need it.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-list">
+                        <li><a href="#services">Prenatal Care</a></li>
+                        <li><a href="#services">Labor & Delivery</a></li>
+                        <li><a href="#services">Postpartum Care</a></li>
+                        <li><a href="#services">Lactation Consulting</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-heading">Company</h4>
+                    <ul class="footer-list">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Providers</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-heading">Support</h4>
+                    <ul class="footer-list">
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 MotherWell. All rights reserved.</p>
+            <p class="footer-disclaimer">For medical emergencies, call 911 or visit your nearest emergency room.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile navigation toggle
+        document.querySelector('.nav-toggle').addEventListener('click', function() {
+            const expanded = this.getAttribute('aria-expanded') === 'true';
+            this.setAttribute('aria-expanded', !expanded);
+            document.querySelector('.nav-menu').classList.toggle('nav-menu-open');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                document.querySelector('.nav-menu').classList.remove('nav-menu-open');
+                document.querySelector('.nav-toggle').setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        // Form submission (visual only)
+        document.querySelector('.contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your request! We will contact you within 24 hours to confirm your appointment.');
+            this.reset();
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
